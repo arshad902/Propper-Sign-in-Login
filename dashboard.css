@@ -1,40 +1,41 @@
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
 body {
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #667eea, #764ba2);
+    background: linear-gradient(135deg,#667eea, #ff0000);
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    gap: 25px;
+    gap: 20px;
 }
+
 h1 {
     color: white;
     font-size: 35px;
 }
+
 button {
-    padding: 14px 25px;
-    border: none;
+    width: 200px;
+    padding: 13px;
+    border: 2px solid;
     border-radius: 7px;
-    color: white;
+    background: rgb(255, 255, 255);
+    border-color: red;
+    color: #ff0000;
     font-size: 16px;
+    font-weight: bold;
     cursor: pointer;
-    margin: 8px;
+    transition: 0.3s;
 }
-#delete-btn {
-    background: #e74c3c;
-}
-#delete-btn:hover {
-    background: #c0392b;
-}
-#logout-btn {
-    background: #222;
-}
-#logout-btn:hover {
-    background: #444;
+
+button:hover {
+    background: #ffa9a9;
+    transform: translateY(-2px);
 }
